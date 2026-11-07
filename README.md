@@ -1,6 +1,6 @@
 # 🚀 About Me
 
-🎓 FullStack Web Developer especialized in Front end technologies. 
+🎓 FullStack Software Developer especialized in Front end technologies. 
 Based in NL
 
 ### Latest projects
