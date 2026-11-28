@@ -5,6 +5,7 @@ Based in NL
 
 ### Latest projects
 
+- [Nichos.app](https://nichos.app/)
 - [SlopGuesser.dev](https://slopguesser.dev/)
 - [LatencyRadar](https://latencyradar.com/)
 
